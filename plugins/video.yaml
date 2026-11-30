@@ -1,0 +1,5 @@
+kind: plugin
+id: video
+repo: kite-plus/plugin-video
+official: true
+icon: docs/icon.svg
