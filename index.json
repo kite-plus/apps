@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-10-11T18:08:32Z",
+  "generated": "2026-11-30T15:39:52Z",
   "apps": [
     {
       "kind": "plugin",
@@ -178,6 +178,49 @@
           "inject": 2,
           "hooks": [
             "build_complete"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "plugin",
+      "id": "video",
+      "official": true,
+      "repo": "kite-plus/plugin-video",
+      "title": {
+        "en": "Video",
+        "zh-CN": "视频"
+      },
+      "description": {
+        "en": "A video link pasted on its own line becomes a player.",
+        "zh-CN": "独占一行的视频链接会变成播放器，站内文件、Bilibili 与 YouTube 都认。"
+      },
+      "author": {
+        "name": "Kite",
+        "url": "https://github.com/kite-plus"
+      },
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/kite-plus/plugin-video",
+      "icon": "https://cdn.jsdelivr.net/gh/kite-plus/plugin-video@v0.1.0/docs/icon.svg",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "published": "2026-11-28T12:38:41Z",
+          "notes": "https://github.com/kite-plus/plugin-video/releases/tag/v0.1.0",
+          "api": "kite/plugin/v1",
+          "requires": ">=0.1.0 <2.0.0",
+          "archive": {
+            "urls": [
+              "https://cdn.jsdelivr.net/gh/kite-plus/apps@plugin-video-0.1.0/video-0.1.0.zip",
+              "https://github.com/kite-plus/plugin-video/releases/download/v0.1.0/video-0.1.0.zip"
+            ],
+            "sha256": "8fc5de4e3007e560751e1c140c68829da3bc6e205dddb126d849ffdbc4665d27",
+            "size": 1565401
+          },
+          "loads": [],
+          "inject": 1,
+          "hooks": [
+            "transform_html"
           ]
         }
       ]
